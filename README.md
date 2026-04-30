@@ -1,2 +1,7 @@
-# demo-estudio-juridico-wisniacki-asociados
-Demo web para Estudio Juridico Wisniacki &amp; Asociados — diseñada por eterlab.
+# Estudio Juridico Wisniacki & Asociados
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
